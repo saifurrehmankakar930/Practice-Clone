@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colorful Submit Buttons</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background: #f5f5f5;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .color-button {
+            padding: 15px 30px;
+            border: none;
+            border-radius: 8px;
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            width: 200px;
+        }
+        
+        .color-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+        }
+        
+        
+        .red { 
+            background: linear-gradient(45deg, #FF6B6B, #FF4757); 
+     }
+        .blue {
+             background: linear-gradient(45deg, #3742FA, #5352ED); 
+        }
+        .green {
+             background: linear-gradient(45deg, #2ED573, #1DD1A1); 
+        }
+        .yellow {
+             background: linear-gradient(45deg, #FF9F1A, #FFD32A); color: #333; 
+        }
+        .orange {
+             background: linear-gradient(45deg, #FF7F50, #FF6348); 
+        }
+        .purple {
+             background: linear-gradient(45deg, #8B78E6, #706FD3); 
+        }
+        .pink {
+             background: linear-gradient(45deg, #FF6B9D, #FF9FF3); 
+        }
+        .brown {
+             background: linear-gradient(45deg, #CD6133, #CC8E35);
+        }
+        .black {
+             background: linear-gradient(45deg, #2F3542, #57606F); 
+        }
+        .teal {
+             background: linear-gradient(45deg, #00CEC9, #00B4D8);
+        }
+    </style>
+</head>
+<body>
+    <button onclick="ChangeBackgroundColor('RED')" id="Btn" class="color-button red" type="submit">RED</button>
+    <button onclick="ChangeBackgroundColor('BLUE')" id="Btn" class="color-button blue" type="submit">BLUE</button>
+    <button onclick="ChangeBackgroundColor('GREEN')" id="Btn" class="color-button green" type="submit">GREEN</button>
+    <button onclick="ChangeBackgroundColor('YELLOW')" id="Btn" class="color-button yellow" type="submit">YELLOW</button>
+    <button onclick="ChangeBackgroundColor('ORANGE')" id="Btn" class="color-button orange" type="submit">ORANGE</button>
+    <button onclick="ChangeBackgroundColor('PURPLE')" id="Btn" class="color-button purple" type="submit">PURPLE</button>
+    <button onclick="ChangeBackgroundColor('PINK')" id="Btn" class="color-button pink" type="submit">PINK</button>
+    <button onclick="ChangeBackgroundColor('BROWN')" id="Btn" class="color-button brown" type="submit">BROWN</button>
+    <button onclick="ChangeBackgroundColor('BLACK')" id="Btn" class="color-button black" type="submit">BLACK</button>
+    <button onclick="ChangeBackgroundColor('TEAL')" id="Btn" class="color-button teal" type="submit">TEAL</button>
+</body>
+<script src="./App.js"></script>
+</html>
