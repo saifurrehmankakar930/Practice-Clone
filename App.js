@@ -1,4 +1,4 @@
 const body = document.querySelector('body');
-function ChangeBackgroundColor(color) {
+function ChangeColor(color) {
     body.style.backgroundColor = color;
 }
